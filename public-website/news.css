@@ -1,0 +1,12 @@
+.feat{display:grid;grid-template-columns:1fr 1fr;border-radius:24px;overflow:hidden;background:var(--n9);color:#fff;box-shadow:var(--lift);margin-bottom:32px}
+.feat .vis{background:linear-gradient(135deg,var(--t7),var(--n9));min-height:240px;display:grid;place-items:center;font-size:84px;color:#ffffff40}
+.feat .vis svg{width:1em;height:1em}
+.feat .tx{padding:36px}.feat h2{font-size:26px;font-weight:800;margin:12px 0}.feat p{color:var(--n2);margin:0}
+.feat .meta{color:var(--n2)}
+.nc{display:flex;flex-direction:column}.nc h3{margin:12px 0 8px!important;font-size:17px}.nc p{margin:0}
+.cnt{color:var(--mut);font-size:14px;margin:0 0 16px}
+@media(max-width:800px){.feat{grid-template-columns:1fr}}
+/* Optional images on news records (shown only when an image is set in the ERP) */
+.nimg{width:100%;height:160px;object-fit:cover;border-radius:12px;margin-bottom:14px;display:block}
+.feat .vis{position:relative;overflow:hidden}
+.feat .vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

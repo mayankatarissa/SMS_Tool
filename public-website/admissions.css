@@ -1,0 +1,19 @@
+.trk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.trk li{position:relative;text-align:center;padding:0 12px}
+.trk li::after{content:"";position:absolute;top:19px;left:calc(50% + 24px);right:calc(-50% + 24px);height:2px;background:var(--t1)}.trk li:last-child::after{display:none}
+.trk b{width:40px;height:40px;border-radius:50%;background:var(--n9);color:var(--g4);display:grid;place-items:center;margin:0 auto 12px;font-family:Manrope}
+.trk h3{font-size:16px}.trk p{font-size:13px;color:var(--mut);margin:4px 0 0}
+.kd{list-style:none;margin:0;padding:0}.kd li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}.kd li:first-child{border:0}
+.kd b{color:var(--t7);font-family:Manrope}.kd span{color:var(--mut);font-size:14px;display:block}
+.docs{list-style:none;margin:0;padding:0;display:grid;gap:12px}.docs li{display:flex;gap:10px;align-items:flex-start}.docs svg{color:var(--t6);margin-top:5px}
+.note{margin-top:16px;font-size:13px;color:var(--mut)}
+.enquiry-card{max-width:900px;margin:0 auto}
+.enquiry-card>.eyebrow{margin-bottom:6px}
+.enquiry-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.enquiry-form label{display:grid;gap:6px;color:var(--n7);font-size:13px;font-weight:600}
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--n9);font:inherit}
+.enquiry-form .full-field{grid-column:1/-1}
+.enquiry-form button{justify-self:start}
+#admissionEnquiryStatus{align-self:center;color:var(--t7);font-size:14px}
+@media(max-width:800px){.trk{grid-template-columns:1fr 1fr;row-gap:24px}.trk li::after{display:none}}
+@media(max-width:600px){.enquiry-form{grid-template-columns:1fr}.enquiry-form .full-field{grid-column:auto}}

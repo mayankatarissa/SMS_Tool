@@ -1,0 +1,135 @@
+/* Shared AI UI styles */
+.ai-badge{display:inline-block;background:#ede9fe;color:#5b21b6;border-radius:10px;padding:2px 9px;font-size:12px;font-weight:700}
+.ai-loading{display:flex;align-items:center;gap:12px;padding:28px;justify-content:center;color:var(--mut)}
+.ai-spinner{width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--green);border-radius:50%;animation:aispin .8s linear infinite}
+@keyframes aispin{to{transform:rotate(360deg)}}
+.ai-error{border:1px solid #f3c1b8;background:#fdf1ee;color:#7a2a1d;border-radius:10px;padding:12px 14px;margin:12px 0}
+.ai-error p{margin:4px 0 8px}
+.ai-warn{background:#fffbeb;border:1px solid #f5d98b;color:#7a5a05;border-radius:10px;padding:8px 12px;margin:10px 0;font-size:14px}
+.ai-chip{display:inline-block;background:#edf2f7;color:var(--tx);border-radius:10px;padding:2px 9px;font-size:12px;margin-right:6px}
+/* Teacher paper generator */
+#aiPaperDialog{width:min(1040px,calc(100vw - 24px))}
+.ai-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ai-head .btn{margin:0}
+.ai-form .ai-wide{grid-column:1/-1}
+.ai-types{border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.ai-types legend{font-size:13px;font-weight:600;color:var(--mut);padding:0 6px}
+.ai-check{display:flex!important;grid-template-columns:none!important;align-items:center;gap:6px;color:var(--tx)!important;font-weight:500!important}
+.ai-check input{width:auto!important}
+.ai-form-error{color:var(--red);font-weight:600}
+.ai-toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin:6px 0 10px}
+.ai-sets{display:flex;gap:6px;flex-wrap:wrap}
+.ai-sets button,.ai-tabs button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer;color:var(--tx)}
+.ai-sets button.on,.ai-tabs button.on{background:var(--green);border-color:var(--green);color:#fff}
+.ai-sets button:disabled{opacity:.5;cursor:not-allowed}
+.ai-total{font-weight:700;background:var(--tint);color:var(--green);border-radius:10px;padding:5px 12px}
+.ai-total.bad{background:#fdf1ee;color:var(--red)}
+.ai-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.ai-list{display:grid;gap:12px}
+.ai-q{border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:8px;background:#fff}
+.ai-q.is-busy{opacity:.55;pointer-events:none}
+.ai-q header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ai-q label,.ai-rubric{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut)}
+.ai-q input,.ai-q select,.ai-q textarea,.ai-rubric textarea,.ai-regen input,.ai-add select{width:100%;min-width:0;color:var(--tx);font:inherit}
+.ai-q textarea,.ai-rubric textarea{resize:vertical}
+.ai-inl{display:flex!important;align-items:center;gap:6px}
+.ai-inl input,.ai-inl select{width:auto!important}
+.ai-inl input[type=number]{width:70px!important}
+.ai-q-actions{margin-left:auto;display:flex;gap:4px}
+.ai-q-actions .btn{margin:0}
+.ai-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.ai-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}
+.ai-regen{display:flex;gap:8px;align-items:center}
+.ai-regen .btn{margin:0;white-space:nowrap}
+.ai-add{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.ai-add select{width:auto}
+.ai-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-top:16px}
+.ai-actions .btn{margin:0}
+.ai-confirm{margin-top:14px;border:2px solid var(--green);border-radius:12px;padding:12px 14px;background:var(--tint)}
+.ai-confirm .btn{margin:6px 6px 0 0}
+.ai-sheet{border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff}
+.ai-sheet h3{text-align:center;margin-bottom:4px}
+.ai-meta{text-align:center;color:var(--mut);font-size:13px}
+.ai-instr{margin:12px 0;font-size:14px}.ai-instr ol{margin:4px 0 0 20px}
+.ai-sheet h4{margin:16px 0 6px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.ai-pq{margin:8px 0}.ai-pq p{margin:0 0 4px}
+.ai-marks{float:right;color:var(--mut);font-weight:600}
+.ai-optlist{list-style:none;margin:0 0 4px 18px;padding:0}
+.ai-tags{margin:2px 0 0}
+.ai-table{width:100%;border-collapse:collapse}.ai-table th,.ai-table td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+@media(max-width:600px){.ai-regen{flex-direction:column;align-items:stretch}.ai-q-actions{margin-left:0}}
+/* Student AI Learning Assistant */
+.ai-tutor-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.ai-ctl{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+.ai-ctl label,.ai-compose .ai-inl{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut)}
+.ai-modes{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.ai-modes button,.ai-chipbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;color:var(--tx)}
+.ai-modes button.on{background:var(--green);border-color:var(--green);color:#fff}
+.ai-feed{border:1px solid var(--line);border-radius:12px;background:#f8fafc;padding:12px;max-height:440px;min-height:120px;overflow:auto;display:grid;gap:10px;align-content:start}
+.ai-msg{display:grid;gap:6px}
+.ai-msg.user{justify-items:end}
+.ai-bub{max-width:min(720px,92%);border-radius:14px;padding:10px 14px;background:#fff;border:1px solid var(--line);line-height:1.5;overflow-wrap:anywhere}
+.ai-msg.user .ai-bub{background:var(--green);color:#fff;border-color:var(--green)}
+.ai-bub p{margin:0 0 8px}.ai-bub p:last-child{margin:0}
+.ai-bub ul,.ai-bub ol{margin:4px 0 8px 20px}
+.ai-bub h5{margin:8px 0 4px;font-size:14px}
+.ai-bub pre{background:#0b1f33;color:#e6f1ff;padding:10px;border-radius:8px;overflow:auto}
+.ai-bub code{background:#edf2f7;border-radius:4px;padding:0 4px}.ai-bub pre code{background:none;padding:0}
+.ai-md-table{border-collapse:collapse;margin:6px 0}.ai-md-table td,.ai-md-table th{border:1px solid var(--line);padding:4px 8px}
+.ai-tools{display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12px}
+.ai-tools button{border:0;background:none;color:var(--green);cursor:pointer;font:inherit;font-size:12px;text-decoration:underline;padding:0}
+.ai-follow,.ai-empty{display:flex;gap:6px;flex-wrap:wrap}
+.ai-edit{width:100%;font:inherit;margin-bottom:6px}
+.ai-compose{display:flex;gap:10px;align-items:flex-end;margin-top:10px;flex-wrap:wrap}
+.ai-compose textarea{flex:1;min-width:200px;font:inherit;resize:vertical}
+.ai-note{margin-top:8px}
+.ai-quiz{display:grid;gap:10px}
+.ai-quiz-q{border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:grid;gap:4px}
+.ai-quiz-q legend{font-weight:600;padding:0 6px}
+.ai-quiz-q label{display:flex;gap:8px;align-items:center;padding:3px 6px;border-radius:6px}
+.ai-quiz-q label.right{background:#dcfce7}.ai-quiz-q label.wrong{background:#fee2e2}
+.ai-quiz-exp{margin:4px 0 0;font-size:13px}.ai-quiz-score{font-weight:700;color:var(--green)}
+/* Student Homework: AI Concept Help */
+.aih-host{margin-top:10px}
+.ai-hw-panel{margin-top:10px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:12px 14px;display:grid;gap:10px}
+.ai-hw-field{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut)}
+.ai-hw-field textarea{width:100%;font:inherit;color:var(--tx);resize:vertical}
+.ai-hw-file{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:13px}
+.ai-hw-file label{display:grid;gap:4px;font-weight:600;color:var(--mut)}
+.ai-x{border:0;background:none;cursor:pointer;font-size:14px;color:var(--mut);padding:0 2px}
+.ai-modes button:disabled{opacity:.5;cursor:not-allowed}
+/* Student Study Resources: AI Revision Notes */
+#aiReviseHost{margin:10px 0 16px}
+.air-result{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:10px}
+.air-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.air-flash,.air-card{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#f8fafc;display:grid;gap:6px;align-content:start}
+.air-flash.on{background:var(--tint)}
+.air-flash p,.air-back{margin:0}
+.air-card label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut)}
+.air-card textarea,.ai-hw-field input{width:100%;font:inherit;color:var(--tx)}
+.air-saved{border-top:1px solid var(--line);padding-top:8px}
+.air-saved summary{cursor:pointer;color:var(--green);font-weight:600}
+.air-saved-item{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 0}
+.air-pre{white-space:pre-wrap;background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit;font-size:14px}
+
+#aiFeeHost,#aiLibraryRecHost,#aiDisciplineHost,#aiParentChildHost,#aiParentAttHost,#aiParentStudyHost{margin-top:16px}
+#aiParentMsgHost,#aiParentDigestHost{margin-top:16px}
+#aiParentMsgHost .ai-wide{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut);margin:8px 0}
+#aiParentMsgHost .ai-wide textarea{width:100
+#aiParentMsgHost,#aiParentDigestHost{margin-top:16px}
+#aiParentMsgHost .ai-wide{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut);margin:8px 0}
+#aiParentMsgHost .ai-wide textarea{width:100%;font:inherit}
+
+/* Parent Support assistant and Accountant AI panels (Steps 23-26) */
+#aiParentSupportHost .ai-confirm .ai-wide{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut);margin:8px 0}
+#aiParentSupportHost .ai-confirm textarea,#aiParentSupportHost .ai-confirm input{width:100%;font:inherit;color:var(--tx)}
+#aiParentSupportHost .ai-feed{max-height:380px}
+#aiFinanceInsightsHost,#aiBillingChecksHost,#aiFeeConfigHost{margin:16px 0}
+#aiBillingChecksHost .air-saved table,#aiFeeConfigHost .air-saved table{font-size:13px}
+
+/* Steps 27+: shared AITool / AIChat */
+.ai-tool .ai-ctl label{min-width:180px;flex:1 1 180px}
+.ai-tool .ai-ctl .ai-wide{flex:1 1 100%}
+.ai-tool .ai-ctl input,.ai-tool .ai-ctl select,.ai-tool .ai-ctl textarea{font:inherit;font-weight:400;color:var(--ink,#111);width:100%}
+.ai-tool .ai-feed{max-height:420px;overflow:auto}
+.ai-flag{border-left:3px solid #b45309;padding-left:8px}

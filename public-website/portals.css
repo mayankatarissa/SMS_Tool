@@ -1,0 +1,47 @@
+.portal-directory{display:grid;grid-template-columns:minmax(250px,.8fr) minmax(0,1.4fr);gap:24px;padding-top:52px;padding-bottom:72px}
+.portal-art {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 440px;
+  padding: 32px;
+  border-radius: 22px;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(16, 42, 67, 0.15),
+      rgba(15, 118, 110, 0.10)
+    ),
+    url('../images/portal-students.png') center 42% / cover no-repeat;
+  color: #fff;
+  box-shadow: var(--lift);
+}
+.portal-art::before{width:360px;height:360px;right:-110px;top:-80px;box-shadow:0 0 0 24px #ffffff0a,0 0 0 52px #ffffff08}
+.portal-art::after{width:180px;height:180px;right:28px;top:44px;background:linear-gradient(145deg,#facc1533,transparent)}
+.portal-art-mark{position:absolute;top:34px;left:34px;width:62px;height:62px;display:grid;place-items:center;border-radius:18px;background:var(--g5);color:var(--n9);font:800 22px Manrope}
+.portal-art-copy{position:relative;z-index:1;max-width:330px}
+.portal-art-copy p{color:#d7e5ed;margin:10px 0 0}
+.portal-art-copy h2{font-size:clamp(26px,3.5vw,38px);line-height:1.15;margin:0}
+.portal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.portal-card{display:flex;align-items:center;gap:12px;min-height:96px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--soft);transition:transform .2s,border-color .2s,box-shadow .2s}
+.portal-card:hover{transform:translateY(-3px);border-color:#5eead4;box-shadow:var(--lift)}
+.portal-card:focus-visible{outline:2px solid var(--t6);outline-offset:3px}
+.portal-badge{width:42px;height:42px;display:grid;place-items:center;flex:none;border-radius:12px;background:var(--t5);color:var(--t7);font-size:12px;font-weight:800;letter-spacing:.03em}
+.portal-card-copy{min-width:0;flex:1}
+.portal-card h2{font:700 15px/1.3 Inter,sans-serif;margin:0}
+.portal-card p{font-size:12px;line-height:1.4;color:var(--mut);margin:5px 0 0}
+.portal-arrow{color:var(--t7);font-size:20px}
+@media(max-width:760px){.portal-directory{grid-template-columns:1fr}.portal-art{min-height:250px}}
+@media(max-width:560px){.portal-grid{grid-template-columns:1fr}.portal-directory{padding-top:32px}}
+
+.pb {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(16, 42, 67, 0.55),
+      rgba(16, 42, 67, 0.35)
+    ),
+    url('../images/portal-campus.png') center 45% / cover no-repeat;
+  color: #fff;
+}

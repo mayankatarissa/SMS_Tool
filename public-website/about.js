@@ -1,0 +1,17 @@
+chrome('About','About the school','A school built around every child','Over 15 years of nurturing curious minds and strong character.');
+const lead = [['MN','Dr. Meera Nair','Principal','24 years in school leadership; M.Ed., Ph.D. in Education.'],['RM','Rajiv Menon','Vice Principal','Leads academics, curriculum and examinations.'],['SV','Sunita Verma','Head of Student Welfare','Looks after counselling and co-curricular programmes.']];
+const fac = [['Ms. Sharma','Mathematics','Grades 4–7'],['Mr. Iyer','Science','Grades 6–10'],['Ms. Kapoor','English','Grades 1–5'],['Mr. Das','Computer Science','Grades 6–12'],['Ms. Rao','Hindi & Sanskrit','Grades 3–8'],['Mr. Khan','Physical Education','All grades']];
+const fig = [['12 acres','Green campus'],['96','Smart classrooms'],['8','Science & computer labs'],['25,000+','Library books'],['40','GPS-tracked buses']];
+const hist = [['2008','Founded with 60 students and one big idea.'],['2014','CBSE affiliation received.'],['2019','Smart classrooms, labs and a library added.'],['2024','One connected portal for students, parents and staff.'],['2026','Over 2,450 learners and 180 faculty and staff.']];
+const ach = [['2026','Regional robotics champions (Grades 8–10)'],['2026','98% board results with 41 students above 90%'],['2025','State-level winners in inter-school debate'],['2024','Green School award for waste management'],['2023','District champions in football (under-14)']];
+const ini = n => n.replace(/^(Ms|Mr|Dr)\.\s*/,'').split(' ').map(w=>w[0]).join('').slice(0,2);
+add(`<section class="wrap sp story"><img src="images/about.jpg" alt="Students at ${SC.name}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='../images/about.jpg';}else{this.style.visibility='hidden'}">
+ <div><h2 class="t2">Our story</h2><p>${SC.name} began in 2008 with a small group of families who wanted strong academics without losing the joy of learning. Today it blends classroom teaching with sport, arts and values, supported by a connected campus where parents, teachers and students stay in touch every day.</p>
+ <p>Every child is known by name, and challenged to grow at their own pace.</p></div></section>
+<section class="wrap sp"><div class="two mv"><article class="card"><h3>Our mission</h3><p>To give every child a safe, caring place to learn, question and build character, with teachers who know them well.</p></article>
+ <article class="card"><h3>Our vision</h3><p>Confident, kind and curious young people who are ready for higher education and for life.</p></article></div></section>
+<section class="wrap sp"><h2 class="t2">Leadership</h2><div class="three">${lead.map(l=>`<article class="card"><span class="av">${l[0]}</span><h3>${l[1]}</h3><p><b>${l[2]}</b><br>${l[3]}</p></article>`).join('')}</div></section>
+<section class="wrap sp"><h2 class="t2">Infrastructure</h2><div class="fig">${fig.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join('')}</div></section>
+<section class="wrap sp"><div class="two"><div><h2 class="t2">Our journey</h2><ol class="hist">${hist.map(h=>`<li><b>${h[0]}</b><p>${h[1]}</p></li>`).join('')}</ol></div>
+ <div><h2 class="t2">Achievements</h2><ul class="ach">${ach.map(a=>`<li>${ic('check')}<div><b>${a[1]}</b><small>${a[0]}</small></div></li>`).join('')}</ul></div></div></section>
+<section class="wrap sp"><h2 class="t2">Faculty</h2><div class="grid g4" style="margin-top:0">${fac.map(f=>`<article class="card"><span class="av">${ini(f[0])}</span><h3>${f[0]}</h3><p>${f[1]}<br>${f[2]}</p></article>`).join('')}</div></section>`);

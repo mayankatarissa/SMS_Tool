@@ -1,0 +1,44 @@
+/* Principal panel: tabs, record cards and detail views. Uses the variables from styles.css. */
+.ptab-off{display:none!important}
+.pd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:14px}
+.pd-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:var(--soft);overflow:hidden;transition:border-color .16s,box-shadow .16s,transform .16s}
+.pd-card:hover{border-color:#5eead4;box-shadow:var(--lift);transform:translateY(-2px)}
+.pd-open{flex:1;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:start;gap:12px;padding:18px;border:0;background:none;color:var(--tx);font:inherit;text-align:left;cursor:pointer}
+.pd-avatar{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--tint);color:var(--green);font-weight:800}
+.pd-title{display:grid;align-content:center}
+.pd-title strong{font-size:17px;color:var(--ink)}
+.pd-title small{color:var(--mut)}
+.pd-open>.tag{grid-column:1/-1;justify-self:start}
+.pd-lines{grid-column:1/-1;display:grid;gap:5px;padding-top:11px;border-top:1px solid var(--line);font-size:13px}
+.pd-lines span{display:flex;justify-content:space-between;gap:12px;text-align:right}
+.pd-lines em{font-style:normal;color:var(--mut);text-align:left;white-space:nowrap}
+.pd-actions,.pd-head-actions{display:flex;gap:7px;flex-wrap:wrap}
+.pd-actions{padding:0 18px 16px}
+.pd-crumb{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;font-size:13px;color:var(--mut)}
+.pd-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.pd-head h2,.pd-head p{margin:0}
+.pd-head-actions{margin-left:auto}
+.pd-facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:12px;margin:0 0 16px}
+.pd-facts div{padding:12px 14px;border:1px solid var(--line);border-radius:12px}
+.pd-facts dt{font-size:11px;color:var(--mut)}
+.pd-facts dd{margin:3px 0 0;font-weight:600;overflow-wrap:anywhere}
+.principal-directory-filters[hidden]{display:none}
+.principal-directory-panel .principal-directory-filters{margin-bottom:16px}
+/* Principal sidebar sections */
+#nav .nav-group{justify-content:space-between;margin-top:6px;font-weight:700}
+#nav .nav-group i{font-style:normal;transition:transform .15s}
+#nav .nav-group[aria-expanded="false"] i{transform:rotate(-90deg)}
+#nav .nav-group.has-current{color:#fff}
+#nav .nav-sub{padding-left:10px}
+#nav .nav-sub[hidden]{display:none}
+
+/* Accountant fee workspace */
+.acct-intro.acct-intro-slim{padding:0;background:none;border:0;box-shadow:none;margin:0 0 14px}
+.fee-checklist{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 14px;max-height:220px;overflow:auto}
+.fee-checklist legend{padding:0 6px;font-weight:700;display:flex;gap:14px;align-items:center}
+.fee-checklist legend label,.fee-check{display:flex;gap:8px;align-items:center;font-weight:600;font-size:13px}
+.inline-form .fee-checklist input{width:auto}
+.fee-dialog-actions{display:flex;gap:10px;flex-wrap:wrap}
+.fee-search{padding:14px 18px;margin:0 0 14px}
+.fee-search-field input{font-size:16px;padding:12px 14px}
+.fee-browse-title{margin:2px 0 10px;font-size:14px;color:var(--mut)}
